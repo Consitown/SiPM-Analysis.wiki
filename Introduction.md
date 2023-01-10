@@ -1,6 +1,6 @@
 # The Wavecatcher-Analysis
 
-Read the whole README beforehand. I will use terminology here, that I introduced in the README.
+Read the whole README beforehand. I will use terminology here that I introduced in the README.
 
 ## General info
 
