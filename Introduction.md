@@ -5,7 +5,7 @@ Read the whole README beforehand. I will use terminology here, that I introduced
 ## General info
 
 I renamed the wavecatcher-analysis (WCA) to analysis_programm, so everytime I write something about the wca, I am talking about the stuff inside analysis_programm. \
-The WCA needs CERN Root ver. 6.24/02 or higher compiled with c++17. \
+The WCA needs CERN Root ver. 6.24/02 or higher compiled with c++17[^1]. \
 A complete documentation of all the things the WCA has to offer can be found here:  
 <https://wavecatcher-analysis.web.cern.ch/>  
 <https://wavecatcher-analysis.web.cern.ch/classReadRun.html> \
