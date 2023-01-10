@@ -4,12 +4,16 @@ Read the whole README beforehand. I will use terminology here, that I introduced
 
 ## General info
 
-I renamed the wavecatcher-analysis (WCA) to analysis_programm, so everytime I write something about the wca, I am talking about the stuff inside analysis_programm. \
-The WCA needs CERN Root ver. 6.24/02 or higher compiled with c++17[^1]. \
+I renamed the wavecatcher-analysis (WCA) to analysis_programm, so everytime I write something about the wca, I am talking about the stuff inside analysis_programm.
+
+The WCA needs CERN Root ver. 6.24/02 or higher compiled with c++17. If your ROOT has c++14 you need to change line 15 in analysis_programm/makefile --std=c++17 to --std=c++14.
+
 A complete documentation of all the things the WCA has to offer can be found here:  
 <https://wavecatcher-analysis.web.cern.ch/>  
-<https://wavecatcher-analysis.web.cern.ch/classReadRun.html> \
-See also the README in [the original repository](https://github.com/cscharf-hub/wavecatcher-analysis). \
+<https://wavecatcher-analysis.web.cern.ch/classReadRun.html>
+
+See also the README in [the original repository](https://github.com/cscharf-hub/wavecatcher-analysis).
+
 The WCA uses a centralized script which will be compiled into a library. The functions in this library can then be used to analyze the .bin-files. That is the general idea of the software.
 
 ## About my system
@@ -30,8 +34,8 @@ From tags/v6-26-06@v6-26-06
 With c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0
 Compiled with c++14
 ```
-Although I have c++14 (I checked with [this](https://stackoverflow.com/questions/2324658/how-to-determine-the-version-of-the-c-standard-used-by-the-compiler)), I did not change the necessary line in the makefile (see [^1]). Still worked for me. \
-I used **WSL 2** (Windows Subsystem for Linux 2) with Ubuntu 20.04.5 installed, because Root on Windows is not optimised and I do not recommend it. Also, the WCA does not run on Windows. \
-My processor is a AMD Ryzen 5 5500U with Radeon Graphics.
+Although I have c++14 (I checked with [this](https://stackoverflow.com/questions/2324658/how-to-determine-the-version-of-the-c-standard-used-by-the-compiler)), I did not change the necessary line in the makefile. Still worked for me.
 
-[^1]: If your ROOT has c++14 you need to change line 15 in analysis_programm/makefile --std=c++17 to --std=c++14.
+I used **WSL 2** (Windows Subsystem for Linux 2) with Ubuntu 20.04.5 installed, because Root on Windows is not optimised and I do not recommend it. Also, the WCA does not run on Windows.
+
+My processor is a AMD Ryzen 5 5500U with Radeon Graphics.
