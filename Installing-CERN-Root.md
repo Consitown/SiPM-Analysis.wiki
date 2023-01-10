@@ -30,4 +30,5 @@ For step 7: How to do this on WSL:
 
 For step 5: If an error occurs during building, try doing the command again. This worked for the other student.
 
-Now your Root is ready to be used. Just enter ```root``` and it will start. 
+Now your Root is ready to be used. Just enter ```root``` and it will start. This is how it looks: 
+![Terminal](https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/root_terminal.png)
