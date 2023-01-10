@@ -13,7 +13,7 @@ In theory, you could also install other Debian or Linux distribution, but I reco
 
 ## Install Root
 
-Follow the 8 steps in this [second guide](https://newini.wordpress.com/2017/08/08/install-root/). See the comments below before you start though.
+Follow the first 8 steps in this [second guide](https://newini.wordpress.com/2017/08/08/install-root/). See the comments below before you start though.
 
 For step 3: go to https://root.cern/install/all_releases/ and choose the latest release. Copy the download-link of the source distribution (just right-click on the source distribution file and choose the 'copy link' option; actual description might differ, since my Windows is in german) and use that link instead of the linke given in the guide.
 
@@ -23,7 +23,7 @@ For step 4: Keep all the cmake configurations. Installing root in /opt/root/... 
 
 For step 7: How to do this on WSL:
 + Open a Ubuntu Terminal
-+ type ```sudo nano .bashrc```
++ type ```sudo nano .bashrc``` (the terminal will ask for a pw which you should have already setup when installing the WSL)
 + navigate to the bottom using your arrow keys
 + paste the line given in the guide (with the correct version number)
 + ```Control+O``` and ```Enter``` to save and then ```Control+X``` to exit
