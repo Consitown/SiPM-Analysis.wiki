@@ -1,8 +1,6 @@
 # My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Introduction][intro]
+* [Installing CERN Root][Root_install]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[intro]: https://github.com/SiPM-Analyis/wiki/Introduction
+[Root_install]: https://github.com/SiPM-Analyis/wiki/Introduction
