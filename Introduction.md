@@ -36,6 +36,6 @@ Compiled with c++14
 ```
 Although I have c++14 (I checked with [this](https://stackoverflow.com/questions/2324658/how-to-determine-the-version-of-the-c-standard-used-by-the-compiler)), I did not change the necessary line in the makefile. Still worked for me.
 
-I used **WSL 2** (Windows Subsystem for Linux 2) with Ubuntu 20.04.5 installed, because Root on Windows is not optimised and I do not recommend it. Also, the WCA does not run on Windows.
+I used **WSL 2** (Windows Subsystem for Linux 2) with Ubuntu 20.04.5 installed, because Root on Windows is not optimised and I do not recommend it. Also, the WCA does not run on Windows (ok, maybe it does, but you would have to go some extra miles for that).
 
 My processor is a AMD Ryzen 5 5500U with Radeon Graphics.
