@@ -1,3 +1,5 @@
 # Table of Content
 * [Introduction](https://github.com/Consitown/SiPM-Analysis/wiki/Introduction)
+   * [General Info](https://github.com/Consitown/SiPM-Analysis/wiki/Introduction#general-info)
+   * [About my System](https://github.com/Consitown/SiPM-Analysis/wiki/Introduction#about-my-system)
 * [Installing CERN Root](https://github.com/Consitown/SiPM-Analysis/wiki/Introduction)
