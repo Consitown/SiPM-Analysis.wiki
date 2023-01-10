@@ -9,7 +9,7 @@ I recommend installing the same Ubuntu version as me (so 20.04). If this version
 
 I did not follow the optional step in step 4. In step 5, you do not need to install octave.
 
-Note that Windows will automatically install WSL 2, if you did not have a WSL installed prior.
+Note that Windows will automatically install WSL 2, if you did not have WSL 1 installed prior.
 
 In theory, you could also install other Debian or Linux distribution, but I recommend Ubuntu. All steps further down the line assume that you installed Ubuntu.
 
