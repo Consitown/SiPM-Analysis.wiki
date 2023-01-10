@@ -1,18 +1,34 @@
-This first section is dedicated to demonstrate a way to install CERN Root on Win11.
+# Guide to install Root on Win11
 
-<!-- Dokumentation: (getestet unter Win11 im Januar 23)
-WSL installieren:
-https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview
-alle Schritte befolgen; inklusive updates, configs und wsl2 (grafikeinheit)
+This documentation was originally created and tested (Jan 2023) by another student. I was permitted to use it as I see fit.
 
-Root installieren:
-https://newini.wordpress.com/2017/08/08/install-root/
-Anleitung befolgen
-Link zur aktuellen Version holen von:
-https://root.cern/install/all_releases/
-Aktuellstes Release auswählen und Link von 'source distribution' zum Installieren benutzen
-Bei 3. und 4. immer die aktuelle Versionsnummer ersetzen
-Wenn es Fehler beim Building auswirft einfach den Befehl nochmal ausführen, hat jedenfalls bei mir geholfen
+## Install WSL (Windows Subsystem for Linux)
+Follow all the 6 steps in this [guide](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview). See the comments below before you start though.
+
+I recommend installing the same Ubuntu version as me (so 20.04). If this version is very old by the time you read this, then of course use a newer version. Just be aware that I have not tested other version at the time writing this (Jan 2023).
+
+I did not follow the optional step in step 4. In step 5, you do not need to install octave.
+
+In theory, you could also install other Debian or Linux distribution, but I recommend Ubuntu. All steps further down the line assume that you installed Ubuntu.
+
+## Install Root
+
+Follow the 8 steps in this [second guide](https://newini.wordpress.com/2017/08/08/install-root/). See the comments below before you start though.
+
+For step 3: go to https://root.cern/install/all_releases/ and choose the latest release. Copy the download-link of the source distribution (just right-click on the source distribution file and choose the 'copy link' option; actual description might differ, since my Windows is in german) and use that link instead of the linke given in the guide.
+
+For step 3/4: make sure that the version number (6.22.02 in the guide) is in correspondece with the latest release you just looked for.
+
+For step 4: Keep all the cmake configurations. Installing root in /opt/root/... is preferable.
+
+For step 7: How to do this on WSL:
++ Open a Ubuntu Terminal
++ type ```sudo nano .bashrc```
++ navigate to the bottom using your arrow keys
++ paste the line given in the guide (with the correct version number)
++ ```Control+O``` and ```Enter``` to save and then ```Control+X``` to exit
+
+For step 5: Wenn es Fehler beim Building auswirft einfach den Befehl nochmal ausführen, hat jedenfalls bei mir geholfen
 
 Zum Ausführen hilft es einen Alias einzurichten:
 Bash-Datei öffnen mit
@@ -21,4 +37,3 @@ Am Ende den Alias hinzufügen (name 'root' kann beliebig gewählt werden, versio
 "alias root='source /opt/root/6.22.02-install/bin/thisroot.sh'"
 Datei beenden und speichern
 Eingabe von 'root' sollte dann das root-program starten
--->
