@@ -28,12 +28,6 @@ For step 7: How to do this on WSL:
 + paste the line given in the guide (with the correct version number)
 + ```Control+O``` and ```Enter``` to save and then ```Control+X``` to exit
 
-For step 5: Wenn es Fehler beim Building auswirft einfach den Befehl nochmal ausführen, hat jedenfalls bei mir geholfen
+For step 5: If an error occurs during building, try doing the command again. This worked for the other student.
 
-Zum Ausführen hilft es einen Alias einzurichten:
-Bash-Datei öffnen mit
-"sudo nano /etc/bash.bashrc"
-Am Ende den Alias hinzufügen (name 'root' kann beliebig gewählt werden, versionsnummer wie immer ersetzen)
-"alias root='source /opt/root/6.22.02-install/bin/thisroot.sh'"
-Datei beenden und speichern
-Eingabe von 'root' sollte dann das root-program starten
+Now your Root is ready to be used. Just enter ```root``` and it will start. 
