@@ -1,4 +1,4 @@
-# My menu
+# Table of Content
 * [Introduction][intro]
 * [Installing CERN Root][Root_install]
 
