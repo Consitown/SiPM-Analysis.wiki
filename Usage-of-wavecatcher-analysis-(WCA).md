@@ -11,8 +11,14 @@ Now move the "analysis_programm" folder somewhere reasonable. In my case, I move
 
 <img src="https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/analysis_program_explorer.png" width="700">
 
-So now, all the mportant folders/files are located in ```your_directory\analysis_programm``` (I will call this ```path``` from now on).
+So now, all the important folders/files are located in ```your_directory\analysis_programm``` (I will call this ```path``` from now on).
 
-Now, open an Ubuntu Terminal (WSL-terminal) and type ```cd \mnt\path```. Should look like this:
+Now, open an Ubuntu Terminal (WSL-terminal) and type ```cd /mnt/path```. Should look like this:
 
 <img src="https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/terminal_cd_direc.png" width="700">
+
+Now type ```make -f makefile```. In case the terminal gives back a 'command not found' error, do ```sudo apt install make``` and after successful installation,\
+try ```make -f makefile``` again. Your C++ compiler should start compiling the ReadRun-script and building the libraries. 5 additional files should appear after this:
+
+<img src="https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/ReadRun_libs.png" width="700">
+
