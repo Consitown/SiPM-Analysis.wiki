@@ -14,3 +14,5 @@ Now move the "analysis_programm" folder somewhere reasonable. In my case, I move
 So now, all the mportant folders/files are located in ```your_directory\analysis_programm``` (I will call this ```path``` from now on).
 
 Now, open an Ubuntu Terminal (WSL-terminal) and type ```cd \mnt\path```. Should look like this:
+
+<img src="https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/terminal_cd_direc.png" width="700">
