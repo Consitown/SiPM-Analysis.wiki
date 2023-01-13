@@ -7,3 +7,4 @@
    * [Install Root](https://github.com/Consitown/SiPM-Analysis/wiki/Installing-CERN-Root#install-root)
 * [Usage of wavecatcher-analysis](https://github.com/Consitown/SiPM-Analysis/wiki/Usage-of-wavecatcher-analysis-(WCA))
    * [Install WCA](https://github.com/Consitown/SiPM-Analysis/wiki/Usage-of-wavecatcher-analysis-(WCA)#installing-the-wca)
+   * [Using the macros](https://github.com/Consitown/SiPM-Analysis/wiki/Usage-of-wavecatcher-analysis-(WCA)#using-the-macros)
