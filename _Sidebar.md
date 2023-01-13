@@ -5,3 +5,4 @@
 * [Installing CERN Root](https://github.com/Consitown/SiPM-Analysis/wiki/Installing-CERN-Root)
    * [Install WSL](https://github.com/Consitown/SiPM-Analysis/wiki/Installing-CERN-Root#install-wsl-windows-subsystem-for-linux)
    * [Install Root](https://github.com/Consitown/SiPM-Analysis/wiki/Installing-CERN-Root#install-root)
+* [Usage of wavecatcher-analysis](https://github.com/Consitown/SiPM-Analysis/wiki/Usage-of-wavecatcher-analysis-(WCA))
