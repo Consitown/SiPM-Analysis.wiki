@@ -16,6 +16,8 @@ See also the README in [the original repository](https://github.com/cscharf-hub/
 
 The WCA uses a centralized script which will be compiled into a library. The functions in this library can then be used to analyze the .bin-files. That is the general idea of the software.
 
+Note that I did/am doing this on Windows. If you are using Ubuntu, you can skip some parts (these are commented) and you will need to pay attention to some paths.
+
 ## About my system
 
 I did/am doing the whole Analysis with the following Windows specifications:
