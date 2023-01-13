@@ -22,3 +22,5 @@ try ```make -f makefile``` again. Your C++ compiler should start compiling the R
 
 <img src="https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/ReadRun_libs.png" width="700">
 
+Congrats, you have now installed the WCA. Wasn't so hard now, was it?\
+NB: If you change smth in the ReadRun.cc and/or ReadRun.h , you need to compile the code again. I recommend deleting the 5 files before that because it happend to me a few times that those were not updated.
