@@ -13,11 +13,15 @@ Note that Windows will automatically install WSL 2, if you did not have WSL 1 in
 
 In theory, you could also install other Debian or Linux distribution, but I recommend Ubuntu. All steps further down the line assume that you installed Ubuntu.
 
+When you start your WSL, it should open a terminal whichs looks like this:
+
+<img src="https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/Ubuntu_terminal.png" width="800">
+
 ## Install Root
 
 Follow the first 8 steps in this [second guide](https://newini.wordpress.com/2017/08/08/install-root/). See the comments below before you start though.
 
-For step 3: go to https://root.cern/install/all_releases/ and choose the latest release. Copy the download-link of the source distribution (just right-click on the source distribution file and choose the 'copy link' option; actual description might differ, since my Windows is in german) and use that link instead of the linke given in the guide.
+For step 3: go to https://root.cern/install/all_releases/ and choose the latest release. Copy the download-link of the source distribution (just right-click on the source distribution file and choose the 'copy link' option; actual description might differ, since my Windows is in german) and use that link instead of the link given in the guide.
 
 For step 3/4: make sure that the version number (6.22.02 in the guide) is in correspondece with the latest release you just looked for.
 
@@ -25,14 +29,16 @@ For step 4: Keep all the cmake configurations. Installing root in /opt/root/... 
 
 For step 7: How to do this on WSL:
 + Open a Ubuntu Terminal
-+ type ```sudo nano .bashrc``` (the terminal will ask for a pw which you should have already setup when installing the WSL)
++ type ```sudo nano .bashrc``` (the terminal will ask for a pw which you should have already chosen when installing the WSL)
 + navigate to the bottom using your arrow keys
 + paste the line given in the guide (with the correct version number)
 + ```Control+O``` and ```Enter``` to save and then ```Control+X``` to exit
 
 For step 5: If an error occurs during building, try doing the command again. This worked for the other student.
 
-Now your Root is ready to be used. Just enter ```root``` and it will start. This is how it looks: 
-![Terminal](https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/root_terminal.png)
+Now your Root is ready to be used. Just enter ```root``` and it will start. This is how it looks:
 
-Try ```.demo``` for example.
+<img src="https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/root_terminal.png" width="800">
+
+Try ```.demo``` 
+for example.
