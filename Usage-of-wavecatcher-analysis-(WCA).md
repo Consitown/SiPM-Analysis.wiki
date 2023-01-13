@@ -1,1 +1,19 @@
-blabla
+# Usage of the WCA
+
+## Installing the WCA
+
+See also the README in the [original repository](https://github.com/cscharf-hub/wavecatcher-analysis).
+
+First, download my repository (SiPM-analysis), unzip it, delete the leftover .zip-file (you won't need it) and delete the "images_wiki" and "RootReader" folders.\
+The "images_wiki" folder is obviously only needed for the images in this wiki, the "RootReader" is not needed for the WCA and it is only in the repository for pure documentary reasons. You may also want to delete the "WC-setup" folder. It only contains some .bat-files that are needed for the data taking, but should also be saved on the computer, which takes the measurements and the server on which the measurements are saved. I have this in my repository as a backup.
+
+Now move the "analysis_programm" folder somewhere reasonable. In my case, I moved it to ```D:\Work_SHK_Bachelor\``` which looks like this (don't mind all the additional folders/files, I will explain the purpose of everything): 
+
+<img src="https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/analysis_program_explorer.png" width="700">
+
+So now, all the mportant folders/files are located in ```your_directory\analysis_programm``` (I will call this ```path``` from now on).
+
+Now, open an Ubuntu Terminal (WSL-terminal) and type ```cd \mnt\path```. Should look like this:
+
+
+
