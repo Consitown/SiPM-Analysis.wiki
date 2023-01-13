@@ -15,7 +15,7 @@ In theory, you could also install other Debian or Linux distribution, but I reco
 
 When you start your WSL, it should open a terminal whichs looks like this:
 
-<img src="https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/Ubuntu_terminal.png" width="800">
+
 
 ## Install Root
 
