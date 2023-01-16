@@ -1,5 +1,7 @@
 # Guide to install Root on Win11
 
+If you are not using Windows, installing Root should not be that hard. See this [page](https://root.cern/install/) (for Ubuntu go to the second section of this page). I recommend either downloading a pre-compiled distribution or using Conda.
+
 This documentation was originally created and tested (Jan 2023) by another student. I was permitted to use it as I see fit.\
 If you are using Ubuntu from the getgo, you can skip the "Install WSL" part.
 
