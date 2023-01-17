@@ -18,7 +18,7 @@ In theory, you could also install other Debian or Linux distribution, but I reco
 
 When you start your WSL, it should open a terminal whichs looks like this:
 
-<img src="https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/Ubuntu_terminal.png" width="800">
+<img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/Ubuntu_terminal.png" width="800">
 
 ## Install Root
 
@@ -41,7 +41,7 @@ For step 5: If an error occurs during building, try doing the command again. Thi
 
 Now your Root is ready to be used. Just enter ```root``` and it will start. This is how it looks:
 
-<img src="https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/root_terminal.png" width="800">
+<img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/Root_terminal.png" width="800">
 
 Try ```.demo``` 
 for example.
