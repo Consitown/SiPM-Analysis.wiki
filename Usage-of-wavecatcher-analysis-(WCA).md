@@ -9,18 +9,18 @@ The "images_wiki" folder is obviously only needed for the images in this wiki, t
 
 Now move the "analysis_programm" folder somewhere reasonable. In my case, I moved it to ```D:\Work_SHK_Bachelor\``` which looks like this (don't mind all the additional folders/files, I will explain the purpose of everything): 
 
-<img src="https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/analysis_program_explorer.png" width="700">
+<img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/analysis_program_explorer.png" width="700">
 
 So now, all the important folders/files are located in ```your_directory\analysis_programm``` (I will call this ```path``` from now on).
 
 Now, open an Ubuntu Terminal (WSL-terminal) and type ```cd /mnt/path```. Should look like this:
 
-<img src="https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/terminal_cd_direc.png" width="700">
+<img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/terminal_cd_direc.png" width="700">
 
 Now type ```make -f makefile```. In case the terminal gives back a 'command not found' error, do ```sudo apt install make``` and after successful installation,\
 try ```make -f makefile``` again. Your C++ compiler should start compiling the ReadRun-script and building the libraries. 5 additional files should appear after this:
 
-<img src="https://github.com/Consitown/SiPM-Analysis/blob/main/images_wiki/ReadRun_libs.png" width="700">
+<img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/ReadRun_libs.png" width="700">
 
 Congrats, you have now installed the WCA. Wasn't so hard now, was it?\
 NB: If you change smth in the ReadRun.cc and/or ReadRun.h , you need to compile the code again. I recommend deleting the 5 files before that because it happend to me a few times that those were not updated.
