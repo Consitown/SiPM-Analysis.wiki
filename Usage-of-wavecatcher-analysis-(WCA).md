@@ -33,4 +33,4 @@ Open an Ubuntu Terminal (WSL-terminal) and type ```cd /mnt/path```. Type ```root
 
 <img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/terminal_macro.png" width="700">
 
-the ```.x``` tells ROOT that it shall compile and execute that file ```macros/read_everyother_group.cc``` is the path to the file and ```(4)``` is a paramater of the macro which in this case chooses the .bin-files which are about to be analysed. More on that can be found [here](https://github.com/Consitown/SiPM-Analysis/wiki/Struture-of-macros) 
+the ```.x``` tells ROOT that it shall compile and execute that file ```macros/read_everyother_group.cc``` is the path to the file and ```(4)``` is a paramater of the macro which in this case chooses the .bin-files which are about to be analysed. More on that can be found [here](https://github.com/Consitown/SiPM-Analysis/wiki/Struture-of-macros).
