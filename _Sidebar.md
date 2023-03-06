@@ -8,3 +8,4 @@
 * [Usage of wavecatcher-analysis](https://github.com/Consitown/SiPM-Analysis/wiki/Usage-of-wavecatcher-analysis-(WCA))
    * [Install WCA](https://github.com/Consitown/SiPM-Analysis/wiki/Usage-of-wavecatcher-analysis-(WCA)#installing-the-wca)
    * [Using the macros](https://github.com/Consitown/SiPM-Analysis/wiki/Usage-of-wavecatcher-analysis-(WCA)#using-the-macros)
+* [Structure of macros](https://github.com/Consitown/SiPM-Analysis/wiki/Structure-of-macros)
