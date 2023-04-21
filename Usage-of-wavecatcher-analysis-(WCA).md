@@ -11,9 +11,9 @@ Now move the "analysis_programm" folder somewhere reasonable. In my case, I move
 
 <img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/analysis_program_explorer.png" width="700">
 
-So now, all the important folders/files are located in ```your_directory\analysis_programm``` (I will call this ```path``` from now on).
+So now, all the important folders/files are located in `your_directory\analysis_programm` (I will call this `path` from now on).
 
-Now, open an Ubuntu Terminal (WSL-terminal) and type ```cd /mnt/path```. Should look like this:
+Now, open an Ubuntu Terminal (WSL-terminal) and type `cd /mnt/path`. Should look like this:
 
 <img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/terminal_cd_direc.png" width="700">
 
@@ -23,7 +23,15 @@ try ```make -f makefile``` again. Your C++ compiler should start compiling the R
 <img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/ReadRun_libs.png" width="700">
 
 Congrats, you have now installed the WCA. Wasn't so hard now, was it?\
-NB: If you change smth in the ReadRun.cc and/or ReadRun.h , you need to compile the code again. I recommend deleting the 5 files before that because it happend to me a few times that those were not updated.
+NB: If you change smth in the ReadRun.cc and/or ReadRun.h , you need to compile the code again. I recommend deleting the 5 files before that because it happend to me a few times that those were not updated.\
+To test whether the installation of the WCA was successful, try to execute `read_exampledata.cc`. Do it like this:
+1. Open `read_exampledata.cc` (it is in the `path/macros/` directory).
+2. Replace the string in line 20 (it should be `"/mnt/d/Work_SHK_Bachelor/analysis-program/measurements/"` when you first open the macro) with `"/path/measurements/"`. Otherwise, ROOT won't be able to find the right `.bin`-file.
+3. Open a WSL-terminal, navigate to `path` (`cd /mnt/path/`) and open ROOT.
+4. Execute the macro with `.x macros/read_exampledata.cc`
+5. If it works, some windows with histograms should pop up.
+
+<img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/example_execute.png" width="700">
 
 ## Using the macros
 
