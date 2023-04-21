@@ -22,6 +22,8 @@ The `case()` function here uses the integer you gave the macro when calling it. 
 
 Next is initializing the functions and stuff defined in the ReadRun.cc and ReadRun.h as a class I called `mymeas`. If you want to use **anything** from the ReadRun, you will have to write `mymeas.` in front of it. E.g. the function `ReadRun::ReadFile()` is defined in ReadRun.cc; if you want to use it in the macro, you have to write `mymeas.ReadFile()`, like it is done in the picture. The arguments of `ReadFile` here go as follows: ROOT will read in all .bin-files that are stored in the directory `path`; `true` will invert (multiplication with (-1)) all waveforms starting from channel `0`; the results (like histograms) will be stored in `path + "/cfd_results.root"`.
 
+# Preparation for plotting
+
 <img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/plot_active_channels.png" width="400">
 
 You can also configure some variables in the `mymeas` class, like the vector `plot_active_channels`. All variables that can be configured like this are declared in `ReadRun.h` (look around line 251).\
