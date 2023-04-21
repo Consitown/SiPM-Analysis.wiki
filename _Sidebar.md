@@ -10,3 +10,5 @@
    * [Using the macros](https://github.com/Consitown/SiPM-Analysis/wiki/Usage-of-wavecatcher-analysis-(WCA)#using-the-macros)
    * [My file setup](https://github.com/Consitown/SiPM-Analysis/wiki/Usage-of-wavecatcher-analysis-(WCA)#my-file-setup)
 * [Structure of macros](https://github.com/Consitown/SiPM-Analysis/wiki/Structure-of-macros)
+   * [Initializing and file read in](https://github.com/Consitown/SiPM-Analysis/wiki/Structure-of-macros#the-start-initializing--file-read-in)
+   * [Preparation](https://github.com/Consitown/SiPM-Analysis/wiki/Structure-of-macros#preparation-for-plotting)
