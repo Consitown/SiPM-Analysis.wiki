@@ -32,16 +32,15 @@ For step 4: Keep all the cmake configurations. Installing root in /opt/root/... 
 
 For step 7: How to do this on WSL:
 + Open a Ubuntu Terminal
-+ type ```sudo nano .bashrc``` (the terminal will ask for a pw which you should have already chosen when installing the WSL)
++ type `sudo nano .bashrc` (the terminal will ask for a pw which you should have already chosen when installing the WSL)
 + navigate to the bottom using your arrow keys
 + paste the line given in the guide (with the correct version number)
-+ ```Control+O``` and ```Enter``` to save and then ```Control+X``` to exit
++ `Control+O` and `Enter` to save and then `Control+X` to exit
 
 For step 5: If an error occurs during building, try doing the command again. This worked for the other student.
 
-Now your Root is ready to be used. Just enter ```root``` and it will start. This is how it looks:
+Now your Root is ready to be used. Just enter `root` and it will start. This is how it looks:
 
 <img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/Root_terminal.png" width="800">
 
-Try ```.demo``` 
-for example.
+Try `.demo` for example.
