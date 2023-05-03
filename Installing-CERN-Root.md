@@ -20,7 +20,7 @@ When you start your WSL, it should open a terminal whichs looks like this:
 
 <img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/Ubuntu_terminal.png" width="800">
 
-## Install Root
+## Install Root (old; do not use, I will update shortly)
 
 Follow the first 8 steps in this [second guide](https://newini.wordpress.com/2017/08/08/install-root/). See the comments below before you start though.
 
