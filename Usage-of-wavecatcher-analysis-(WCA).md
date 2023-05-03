@@ -17,8 +17,8 @@ Now, open an Ubuntu Terminal (WSL-terminal) and type `cd /mnt/path`. Should look
 
 <img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/terminal_cd_direc.png" width="700">
 
-Now type `make -f makefile`. In case the terminal gives back a 'command not found' error, do `sudo apt install make` and after successful installation,
-try `make -f makefile` again. Your C++ compiler should start compiling the ReadRun-script and building the libraries. 5 additional files should appear after this:
+Now type `make`. In case the terminal gives back a 'command not found' error, do `sudo apt install make` and after successful installation,
+try `make` again. Your C++ compiler should start compiling the ReadRun-script and building the libraries. 5 additional files should appear after this:
 
 <img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/ReadRun_libs.png" width="700">
 
