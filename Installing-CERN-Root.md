@@ -25,7 +25,7 @@ When you start your WSL, it should open a terminal whichs looks like this:
 
 ### Requirements
 CERN ROOT Release 6.24/02 or later recommended (you will automatically install a appropiate version)\
-Needs `make` for compilation, if not already installed, install with e.g. `sudo apt install make`\
+Needs `make` for compilation, if not already installed, install with e.g. `sudo apt install make`
 
 ### Creating the local/costum setup
 Before you do anything, use `cd` to navigate to a sensible directory. DO NOT BE MESSY! You will regret it.\
@@ -67,3 +67,30 @@ Try `.demo` for example.
 
 See also: [original WCA guide](https://cscharf-hub.github.io/wavecatcher-analysis/)\
 I took the bulk of the guide from there with permission of the author C. Scharf. Additionally, you can find how to use the WCA on the HU EE computing infrastructure there.
+
+The documentation of all functions and variables can be found here\
+https://wavecatcher-analysis.web.cern.ch/ \
+https://wavecatcher-analysis.web.cern.ch/classReadRun.html
+
+The documentation of ROOT can be found here:\
+https://root.cern/doc/master/
+
+### Additional remark (worth a read)
+
+You should close root with `.q` and restart it if you want to re-run a macro.
+
+If you start root from a different directory you might need to add
+
+`gSystem->Load("ReadRunLib.sl");`
+
+to your macros or to rootlogon.C (the rootlogon.C needs to be in the directory from where you start CERN ROOT).
+
+Note that you can add `-b` for batch mode or `-q` to quit root after running your macro.
+
+The results of the analysis are stored in `.root` files. In order to see the content of the `.root` files you need to start a TBrowser. You can do so by starting ROOT with `root` and then typing `new TBrowser`. You can, of course, also double click on the file if you have root installed locally. If you don’t like the browser-based TBrowser you can use the old-school TBrowser by calling `root --web=off`.
+
+To save typing, you can create an alias with `sudo nano ~/.bash_aliases` and add the line `alias root='root --web=off'`. For WSL you could also add a Windows browser `alias root='root --web="/mnt/c/Program\ Files\ \(x86\)/.../your-browser.exe"'`.
+
+To update the repository to the latest version, navigate into the folder of the repository and type `git pull` and then compile it again with `make`. Please note that this does not apply if there are changes in your local repository.
+
+The analysis can be easily used with Jupyter Notebook (see examples). It can be installed e. g. with `pip install notebook` and open with `jupyter notebook`.
