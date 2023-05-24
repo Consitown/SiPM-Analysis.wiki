@@ -75,7 +75,7 @@ https://wavecatcher-analysis.web.cern.ch/classReadRun.html
 The documentation of ROOT can be found here:\
 https://root.cern/doc/master/
 
-### Additional remark (worth a read)
+### Additional remarks (worth a read)
 
 You should close root with `.q` and restart it if you want to re-run a macro.
 
