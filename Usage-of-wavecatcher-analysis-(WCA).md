@@ -1,6 +1,6 @@
 # Usage of the WCA
 
-## Installing the WCA
+## Installing the WCA (old, Improvement will come)
 
 See also the README in the [original repository](https://github.com/cscharf-hub/wavecatcher-analysis).
 
