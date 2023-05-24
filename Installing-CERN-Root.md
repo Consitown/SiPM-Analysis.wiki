@@ -21,7 +21,7 @@ When you start your WSL, it should open a terminal whichs looks like this:
 
 <img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/Ubuntu_terminal.png" width="800">
 
-## Install Root + wavecatcher-analysis (WCA) (work in progress)
+## Install Root + wavecatcher-analysis (WCA)
 
 ### Requirements
 CERN ROOT Release 6.24/02 or later recommended (you will automatically install a appropiate version)\
