@@ -37,16 +37,29 @@ To get started, download my repository:
 
 `git clone --depth 1 -b main https://github.com/Consitown/SiPM-Analysis`
 
-Copy the "analysis_programm" folder and move it one level up.
+Inside are 3 folders: `analysis_programm` contains the WCA + my own stuff. The other 2 folders are for documentation only (but don't use much space)\
+Navigate to the WCA:
 
-How to avoid sourcing root everytime on WSL:
-+ Open a Ubuntu Terminal
-+ type `sudo nano .bashrc` (the terminal will ask for a pw which you should have already chosen when installing the WSL)
-+ navigate to the bottom using your arrow keys
-+ paste the line given in the guide (with the correct version number)
-+ `Control+O` and `Enter` to save and then `Control+X` to exit
+`cd ./SiPM-Analysis/analysis_programm`
 
-Now your Root is ready to be used. Just enter `root` and it will start. This is how it looks:
+Check if you have conda and ROOT installed:
+
+`conda --version && root --version`
+
+If you don’t, please first install conda:
+
+`bash etc/scripts/install_miniconda.sh`
+
+and close and restart the shell once the installation has finished. Now you should see a base in front of your username in the shell. This is the default conda environment. You can create dedicated environments for the ROOT installation(s) if you like. ROOT can be installed with
+
+`bash etc/scripts/install_root.sh`
+
+This will likely take a few minutes, so please be patient.\
+Now you should have all the requirements and can compile the analysis library:
+
+`make`
+
+Now your the WCA and Root are ready to be used. Just enter `root` and it will start. This is how it looks (minus the base that you should see in front of your username):
 
 <img src="https://github.com/Consitown/Lab_protocols-images/blob/main/images_wiki/Root_terminal.png" width="800">
 
