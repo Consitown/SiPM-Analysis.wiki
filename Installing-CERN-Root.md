@@ -37,7 +37,7 @@ To get started, download my repository:
 
 `git clone --depth 1 -b main https://github.com/Consitown/SiPM-Analysis`
 
-Inside are 3 folders: `analysis_programm` contains the WCA + my own stuff. The other 2 folders are for documentation only (but don't use much space)\
+Inside are 3 folders: `analysis_programm` contains the WCA + my own stuff. The other 2 folders are for documentation only (but don't use much space).\
 Navigate to the WCA:
 
 `cd ./SiPM-Analysis/analysis_programm`
