@@ -1,4 +1,4 @@
-# Guide to install Root on Win11
+# Guide to install Root on Win11 + WCA
 
 If you are not using Windows from the getgo, you can skip the "Install WSL" part.
 
