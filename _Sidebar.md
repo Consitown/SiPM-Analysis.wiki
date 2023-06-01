@@ -4,7 +4,7 @@
    * [About my System](https://github.com/Consitown/SiPM-Analysis/wiki/Introduction#about-my-system)
 * [Installing CERN Root & WCA](https://github.com/Consitown/SiPM-Analysis/wiki/Installing-CERN-Root-&-WCA)
    * [Install WSL](https://github.com/Consitown/SiPM-Analysis/wiki/Installing-CERN-Root-&-WCA#install-wsl-windows-subsystem-for-linux)
-   * [Install Root + WCA](https://github.com/Consitown/SiPM-Analysis/wiki/Installing-CERN-Root-&-WCA#install-root-+-WCA)
+   * [Install Root + WCA](https://github.com/Consitown/SiPM-Analysis/wiki/Installing-CERN-Root-&-WCA#install-root--wavecatcher-analysis-wca)
 * [Usage of wavecatcher-analysis](https://github.com/Consitown/SiPM-Analysis/wiki/Usage-of-wavecatcher-analysis-(WCA))
    * [Install WCA](https://github.com/Consitown/SiPM-Analysis/wiki/Usage-of-wavecatcher-analysis-(WCA)#installing-the-wca)
    * [Using the macros](https://github.com/Consitown/SiPM-Analysis/wiki/Usage-of-wavecatcher-analysis-(WCA)#using-the-macros)
