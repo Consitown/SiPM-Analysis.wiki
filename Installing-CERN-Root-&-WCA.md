@@ -29,7 +29,7 @@ Needs `make` for compilation, if not already installed, install with e.g. `sudo 
 
 ### Creating the local/costum setup
 Before you do anything, use `cd` to navigate to a sensible directory. DO NOT BE MESSY! You will regret it.\
-On WSL I recommend navigating to a Windows directory like this: 
+On WSL I recommend navigating to a Windows directory **like** this (you may choose whatever path suits your fancy): 
 
 `cd /mnt/c/Users/<your_user_name>/`
 
