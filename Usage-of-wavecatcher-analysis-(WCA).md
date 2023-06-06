@@ -41,16 +41,14 @@ I shall now present what the purpose of each directory/file in the picture from 
 - misc: directory where the fit functions for the ReadRun are stored in a header file.
 - results: directory where I store the results coming from the execution of the macros.
 - server_version: my setup to get the WCA/ROOT running on the institute server
+- src: directory where the script (ReadRun.cc) and the most important header files are stored. This folder is the core of the WCA.
 - files :
    - c++_version.cc : for checking my own installed c++ version (see [this](https://stackoverflow.com/questions/2324658/how-to-determine-the-version-of-the-c-standard-used-by-the-compiler))
-   - clipboard.txt : text file to store some code or other things.
+   - Doxyfile: some documentation
    - interpolation.png : sketch of how the linear interpolation works (used in ReadRun::GetTimingCFD()).
-   - LinkDef.h : header to link all the necessary classes from the WCA with ROOT.
    - makefile : needed to compile the ReadRun.cc script + header files
    - positioncuts.png : sketch that shows the approximate positions (C0,C1,L2,R1,...) of incidence for cosmics through our detector. For orientation.
-   - ReadRun.cc : the srcipt of the WCA - all functions are provided here.
-   - ReadRun.h : header for ReadRun.cc - defines public and private C++ objects. You can see all global variables of the WCA here (e.g. `timing_results`)
    - ReadRun.o : compiled ReadRun.cc .
-   - ReadRunDictUX.cc - ReadRunDictUX_rdict.pcm : I have no idea what these do. But these are necessary I guess.
+   - ReadRunDictUX_rdict.pcm : I have no idea what this does. But it's necessary I guess.
    - ReadRunLib.sl : C++ library with all the functions defined in ReadRun.cc in it.
    - rootlogon.C : tells your ROOT to load ReadRunLib.sl .
