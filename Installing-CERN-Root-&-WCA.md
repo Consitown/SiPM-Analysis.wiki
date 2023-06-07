@@ -4,7 +4,7 @@ If you are not using Windows from the getgo, you can skip the "Install WSL" part
 
 Installing Root can be a headache sometimes. Contact your local software expert if you encounter any problems (although this guide should be pretty reliable).
 
-This "Install WSL" part of this documentation was originally created and tested (Jan 2023) by another student. I was permitted to use it as I see fit.\
+This "Install WSL" part of this documentation was originally created and tested (Jan 2023) by another student. I was permitted to use it as I see fit.
 
 ## Install WSL (Windows Subsystem for Linux)
 Follow all the 6 steps in this [guide](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview). See the comments below before you start though.
